@@ -1,0 +1,5 @@
+const CONFIG = Object.freeze({
+    API_BASE_URL: "http://127.0.0.1:8000",
+    APP_NAME: "Project Name",
+    VERSION: "1.0.0"
+});
